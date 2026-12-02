@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&amp;family=Mulish:wght@400;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261203">
+<link rel="stylesheet" href="../styles.css?v=20261204">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -37,7 +37,28 @@
 </header>
 
 <main id="main">
-  <img class="cover" src="../assets/covers/mit-app-inventor.webp" alt="Drawing app made with MIT App Inventor on a phone and laptop" width="1536" height="1024">
+  <div class="carousel hero-carousel" aria-roledescription="carousel" aria-label="MIT App Inventor course pictures">
+      <div class="track">
+        <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 4">
+          <img src="../assets/covers/mit-app-inventor.webp" alt="Drawing app made with MIT App Inventor on a phone and laptop" width="1536" height="1024" fetchpriority="high">
+        </div>
+        <div class="slide shot" role="group" aria-roledescription="slide" aria-label="2 of 4">
+          <img class="bg" src="../assets/gallery/mit-app-1.webp" alt="" aria-hidden="true" width="1448" height="1086" loading="lazy">
+          <img class="fg" src="../assets/gallery/mit-app-1.webp" alt="A mobile app project created with MIT App Inventor" width="1448" height="1086" loading="lazy">
+        </div>
+        <div class="slide shot" role="group" aria-roledescription="slide" aria-label="3 of 4">
+          <img class="bg" src="../assets/gallery/mit-app-2.webp" alt="" aria-hidden="true" width="1448" height="1086" loading="lazy">
+          <img class="fg" src="../assets/gallery/mit-app-2.webp" alt="Another mobile app project created with MIT App Inventor" width="1448" height="1086" loading="lazy">
+        </div>
+        <div class="slide shot" role="group" aria-roledescription="slide" aria-label="4 of 4">
+          <img class="bg" src="../assets/gallery/mit-app-3.webp" alt="" aria-hidden="true" width="1448" height="1086" loading="lazy">
+          <img class="fg" src="../assets/gallery/mit-app-3.webp" alt="A third mobile app project created with MIT App Inventor" width="1448" height="1086" loading="lazy">
+        </div>
+      </div>
+      <button type="button" class="arrow prev" aria-label="Previous image">‹</button>
+      <button type="button" class="arrow next" aria-label="Next image">›</button>
+      <div class="dots" aria-label="Choose an image"></div>
+  </div>
 
   <section class="section course-title">
     <div class="wrap narrow">
@@ -77,29 +98,6 @@
         <li>A smartphone or tablet for testing applications, where required.</li>
         <li>An interest in exploring, experimenting, and creating!</li>
       </ul>
-    </div>
-  </section>
-
-  <section class="section course-gallery-section" aria-labelledby="gallery-title">
-    <div class="wrap">
-      <h2 id="gallery-title">See What You Can Create</h2>
-      <p class="sub">Explore mobile app projects built with MIT App Inventor.</p>
-      <div class="carousel course-gallery" aria-roledescription="carousel" aria-label="MIT App Inventor projects">
-        <div class="track">
-          <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 3">
-            <img src="../assets/gallery/mit-app-1.webp" alt="A mobile app project created with MIT App Inventor" width="1448" height="1086" loading="lazy">
-          </div>
-          <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 3">
-            <img src="../assets/gallery/mit-app-2.webp" alt="Another mobile app project created with MIT App Inventor" width="1448" height="1086" loading="lazy">
-          </div>
-          <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 3">
-            <img src="../assets/gallery/mit-app-3.webp" alt="A third mobile app project created with MIT App Inventor" width="1448" height="1086" loading="lazy">
-          </div>
-        </div>
-        <button type="button" class="arrow prev" aria-label="Previous image">‹</button>
-        <button type="button" class="arrow next" aria-label="Next image">›</button>
-        <div class="dots" aria-label="Choose an image"></div>
-      </div>
     </div>
   </section>
 
@@ -183,6 +181,6 @@
   addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
 
 </script>
-<script src="../assets/gallery.js?v=20261203" defer></script>
+<script src="../assets/gallery.js?v=20261204" defer></script>
 </body>
 </html>

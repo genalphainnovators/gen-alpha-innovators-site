@@ -1,6 +1,6 @@
-// Course project slideshow: scroll-snap carousel with arrows, dots and autoplay.
+// Course banner slideshow: scroll-snap carousel with arrows, dots and autoplay.
 (() => {
-  const gallery = document.querySelector('.course-gallery');
+  const gallery = document.querySelector('.hero-carousel');
   const track = gallery.querySelector('.track');
   const slides = [...track.children];
   if (slides.length < 2) { gallery.querySelectorAll('.arrow, .dots').forEach(el => el.hidden = true); return; }

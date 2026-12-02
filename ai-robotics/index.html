@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&amp;family=Mulish:wght@400;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261203">
+<link rel="stylesheet" href="../styles.css?v=20261204">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -37,7 +37,20 @@
 </header>
 
 <main id="main">
-  <img class="cover" src="../assets/covers/ai-robotics.webp" alt="Line-following robot car on a black track" width="1536" height="1024">
+  <div class="carousel hero-carousel" aria-roledescription="carousel" aria-label="AI Robotics course pictures">
+      <div class="track">
+        <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 2">
+          <img src="../assets/covers/ai-robotics.webp" alt="Line-following robot car on a black track" width="1536" height="1024" fetchpriority="high">
+        </div>
+        <div class="slide shot" role="group" aria-roledescription="slide" aria-label="2 of 2">
+          <img class="bg" src="../assets/gallery/ai-robotics-1.webp" alt="" aria-hidden="true" width="1402" height="1122" loading="lazy">
+          <img class="fg" src="../assets/gallery/ai-robotics-1.webp" alt="Two students building a robot car with motors, wheels and a battery pack" width="1402" height="1122" loading="lazy">
+        </div>
+      </div>
+      <button type="button" class="arrow prev" aria-label="Previous image">‹</button>
+      <button type="button" class="arrow next" aria-label="Next image">›</button>
+      <div class="dots" aria-label="Choose an image"></div>
+  </div>
 
   <section class="section course-title">
     <div class="wrap narrow">
@@ -75,23 +88,6 @@
         <li>Arduino and ESP32 boards, sensors, motors, and other project components, provided according to course requirements.</li>
         <li>An interest in exploring electronics, robotics, programming, and intelligent technologies!</li>
       </ul>
-    </div>
-  </section>
-
-  <section class="section course-gallery-section" aria-labelledby="gallery-title">
-    <div class="wrap">
-      <h2 id="gallery-title">See Our Robots in Action</h2>
-      <p class="sub">Explore robotics projects built by our students.</p>
-      <div class="carousel course-gallery" aria-roledescription="carousel" aria-label="AI Robotics projects">
-        <div class="track">
-          <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 1">
-            <img src="../assets/gallery/ai-robotics-1.webp" alt="Two students building a robot car with motors, wheels and a battery pack" width="1402" height="1122" loading="lazy">
-          </div>
-        </div>
-        <button type="button" class="arrow prev" aria-label="Previous image">‹</button>
-        <button type="button" class="arrow next" aria-label="Next image">›</button>
-        <div class="dots" aria-label="Choose an image"></div>
-      </div>
     </div>
   </section>
 
@@ -165,6 +161,6 @@
   menu.addEventListener('click', e => { if (e.target.closest('a')) set(false); });
   addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
 </script>
-<script src="../assets/gallery.js?v=20261203" defer></script>
+<script src="../assets/gallery.js?v=20261204" defer></script>
 </body>
 </html>
