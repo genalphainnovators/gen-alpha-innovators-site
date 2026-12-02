@@ -92,6 +92,10 @@ h2{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:700;margin-bottom:12px}
 .dots button::before{content:'';width:10px;height:10px;border-radius:99px;background:rgb(255 255 255/.5);transition:width .2s,background .2s}
 .dots button[aria-current=true]::before{width:20px;background:var(--yellow)}
 
+.mit-gallery-section{background:#f6f2ff}
+.mit-gallery{max-width:900px;margin:0 auto;border-radius:24px;overflow:hidden;box-shadow:0 16px 40px rgb(22 32 75/.16)}
+.mit-gallery .track{aspect-ratio:4/3}
+
 .section{padding:clamp(32px,4vw,52px) 0}
 .section>.wrap>h2,.sub{text-align:center}
 .sub{color:var(--muted);margin-bottom:24px}
