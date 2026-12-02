@@ -1,0 +1,28 @@
+// Course project slideshow: scroll-snap carousel with arrows, dots and autoplay.
+(() => {
+  const gallery = document.querySelector('.course-gallery');
+  const track = gallery.querySelector('.track');
+  const slides = [...track.children];
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  const current = () => Math.round(track.scrollLeft / track.clientWidth);
+  const go = i => track.scrollTo({ left: (i + slides.length) % slides.length * track.clientWidth, behavior: calm.matches ? 'auto' : 'smooth' });
+  const dots = slides.map((_, i) => {
+    const dot = document.createElement('button');
+    dot.type = 'button';
+    dot.setAttribute('aria-label', `Show image ${i + 1} of ${slides.length}`);
+    dot.addEventListener('click', () => go(i));
+    return gallery.querySelector('.dots').appendChild(dot);
+  });
+  const mark = () => {
+    const at = current();
+    dots.forEach((dot, i) => dot.setAttribute('aria-current', i === at));
+    slides.forEach((slide, i) => slide.inert = i !== at);
+  };
+  mark();
+  track.addEventListener('scroll', mark, { passive: true });
+  gallery.querySelector('.prev').addEventListener('click', () => go(current() - 1));
+  gallery.querySelector('.next').addEventListener('click', () => go(current() + 1));
+  setInterval(() => {
+    if (!calm.matches && !document.hidden && !gallery.matches(':hover') && !gallery.querySelector(':focus-visible')) go(current() + 1);
+  }, 5000);
+})();

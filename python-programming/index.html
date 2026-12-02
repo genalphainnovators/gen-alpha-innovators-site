@@ -78,6 +78,26 @@
     </div>
   </section>
 
+  <section class="section course-gallery-section" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <h2 id="gallery-title">See What You Can Code</h2>
+      <p class="sub">Explore Python programming projects created by our students.</p>
+      <div class="carousel course-gallery" aria-roledescription="carousel" aria-label="Python programming projects">
+        <div class="track">
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 2">
+            <img src="../assets/python1.png" alt="A Python programming project created in the course" width="1448" height="1086" loading="lazy">
+          </div>
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 2">
+            <img src="../assets/python2.png" alt="Another Python programming project from the course" width="1448" height="1086" loading="lazy">
+          </div>
+        </div>
+        <button type="button" class="arrow prev" aria-label="Previous image">‹</button>
+        <button type="button" class="arrow next" aria-label="Next image">›</button>
+        <div class="dots" aria-label="Choose an image"></div>
+      </div>
+    </div>
+  </section>
+
   <section class="section lilac" id="modules">
     <div class="wrap">
       <h2>Learning Modules</h2>
@@ -156,5 +176,6 @@
   menu.addEventListener('click', e => { if (e.target.closest('a')) set(false); });
   addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
 </script>
+<script src="../assets/gallery.js" defer></script>
 </body>
 </html>

@@ -78,6 +78,32 @@
     </div>
   </section>
 
+  <section class="section course-gallery-section" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <h2 id="gallery-title">See What You Can Design</h2>
+      <p class="sub">Explore circuit and 3D designs created with Tinkercad.</p>
+      <div class="carousel course-gallery" aria-roledescription="carousel" aria-label="Tinkercad projects">
+        <div class="track">
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 4">
+            <img src="../assets/tinkercad1.png" alt="A Tinkercad project created in the course" width="1448" height="1086" loading="lazy">
+          </div>
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 4">
+            <img src="../assets/tinkercad2.png" alt="A second Tinkercad project from the course" width="1448" height="1086" loading="lazy">
+          </div>
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 4">
+            <img src="../assets/tinkercad3.png" alt="A third Tinkercad project from the course" width="1448" height="1086" loading="lazy">
+          </div>
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="4 of 4">
+            <img src="../assets/tinkercad4.png" alt="A fourth Tinkercad project from the course" width="1448" height="1086" loading="lazy">
+          </div>
+        </div>
+        <button type="button" class="arrow prev" aria-label="Previous image">‹</button>
+        <button type="button" class="arrow next" aria-label="Next image">›</button>
+        <div class="dots" aria-label="Choose an image"></div>
+      </div>
+    </div>
+  </section>
+
   <section class="section lilac" id="modules">
     <div class="wrap">
       <h2>Learning Modules</h2>
@@ -153,5 +179,6 @@
   menu.addEventListener('click', e => { if (e.target.closest('a')) set(false); });
   addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
 </script>
+<script src="../assets/gallery.js" defer></script>
 </body>
 </html>

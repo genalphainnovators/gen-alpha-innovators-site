@@ -78,6 +78,29 @@
     </div>
   </section>
 
+  <section class="section course-gallery-section" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <h2 id="gallery-title">See What You Can Build</h2>
+      <p class="sub">Explore electronics projects created by our students.</p>
+      <div class="carousel course-gallery" aria-roledescription="carousel" aria-label="Simple Electronics projects">
+        <div class="track">
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 3">
+            <img src="../assets/Electronics1.png" alt="An electronics circuit project built in the Simple Electronics course" width="1086" height="1448" loading="lazy">
+          </div>
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 3">
+            <img src="../assets/electronics2.png" alt="A second electronics circuit project from the course" width="1448" height="1086" loading="lazy">
+          </div>
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 3">
+            <img src="../assets/electronics3.png" alt="A third electronics circuit project from the course" width="1086" height="1448" loading="lazy">
+          </div>
+        </div>
+        <button type="button" class="arrow prev" aria-label="Previous image">‹</button>
+        <button type="button" class="arrow next" aria-label="Next image">›</button>
+        <div class="dots" aria-label="Choose an image"></div>
+      </div>
+    </div>
+  </section>
+
   <section class="section lilac" id="modules">
     <div class="wrap">
       <h2>Learning Modules</h2>
@@ -152,5 +175,6 @@
   menu.addEventListener('click', e => { if (e.target.closest('a')) set(false); });
   addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
 </script>
+<script src="../assets/gallery.js" defer></script>
 </body>
 </html>
