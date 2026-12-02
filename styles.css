@@ -229,3 +229,10 @@ footer{background:#04091f;color:#c8cee3;padding:56px 0 24px}
   .cover-copy .actions{width:100%}
   .cover-copy .btn{width:100%}
 }
+
+/* "Explore other courses" row at the bottom of each course page */
+.courses.more{display:flex;flex-wrap:wrap;justify-content:center;gap:24px}
+.courses.more li{width:calc((100% - 96px)/5)}
+.courses.more h3{font-size:1.05rem}
+@media (max-width:1000px){.courses.more li{width:calc((100% - 48px)/3)}}
+@media (max-width:560px){.courses.more{gap:14px}.courses.more li{width:calc((100% - 14px)/2)}.courses.more h3{font-size:.98rem}}
