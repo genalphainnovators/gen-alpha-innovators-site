@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200"><title>AI Robotics</title>
+<defs><linearGradient id="h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfe0ff"/></linearGradient>
+<linearGradient id="v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c5be0"/><stop offset="1" stop-color="#0b2a86"/></linearGradient></defs>
+<ellipse cx="100" cy="176" rx="58" ry="8" fill="#081d5c" opacity=".14"/>
+<path d="M100 40 V24" stroke="#8a93ad" stroke-width="5" stroke-linecap="round"/><circle cx="100" cy="19" r="9" fill="#ff5d73"/><circle cx="97" cy="16" r="2.6" fill="#fff" opacity=".8"/>
+<path d="M60 168 a40 34 0 0 1 80 0 Z" fill="url(#h)" stroke="#aebde0" stroke-width="2"/><path d="M84 168 a16 14 0 0 1 32 0" fill="none" stroke="#1552c4" stroke-width="5" stroke-linecap="round"/>
+<rect x="22" y="80" width="20" height="40" rx="10" fill="#1552c4"/><rect x="158" y="80" width="20" height="40" rx="10" fill="#1552c4"/>
+<rect x="34" y="40" width="132" height="110" rx="38" fill="url(#h)" stroke="#aebde0" stroke-width="2"/>
+<rect x="48" y="62" width="104" height="66" rx="24" fill="url(#v)"/>
+<g fill="#5af0ff"><ellipse cx="80" cy="90" rx="10" ry="12"/><ellipse cx="120" cy="90" rx="10" ry="12"/></g><g fill="#fff"><circle cx="83" cy="85" r="3.6"/><circle cx="123" cy="85" r="3.6"/></g>
+<path d="M88 108 q12 12 24 0" stroke="#5af0ff" stroke-width="5" stroke-linecap="round" fill="none"/>
+</svg>

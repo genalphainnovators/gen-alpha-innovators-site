@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200"><title>Tinkercad</title>
+<defs><radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff5d5d"/><stop offset="1" stop-color="#d81f3a"/></radialGradient>
+<clipPath id="l"><polygon points="50,66 100,94 100,152 50,124"/></clipPath><clipPath id="r"><polygon points="100,94 150,66 150,124 100,152"/></clipPath></defs>
+<ellipse cx="100" cy="170" rx="52" ry="9" fill="#081d5c" opacity=".14"/>
+<polygon points="50,66 100,94 100,152 50,124" fill="#2f7bff"/>
+<polygon points="100,94 150,66 150,124 100,152" fill="#1b4fd0"/>
+<polygon points="100,38 150,66 100,94 50,66" fill="#ffb02e"/>
+<g stroke="#fff" stroke-opacity=".55" stroke-width="2" fill="none"><path d="M75,52 L125,80 M100,38 L150,66 M62,59 L112,87 M88,45 L138,73 M125,52 L75,80 M137,59 L87,87 M112,45 L62,73 M100,38 L50,66" stroke-opacity=".0"/><path d="M75 52 L125 80 M125 52 L75 80"/></g>
+<g clip-path="url(#l)"><g transform="matrix(1 .56 0 1 50 66)" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14 H24 V32 H42"/><path d="M8 46 H30 V40"/></g><g transform="matrix(1 .56 0 1 50 66)" fill="#ffd22e"><circle cx="8" cy="14" r="3.5"/><circle cx="42" cy="32" r="3.5"/><circle cx="8" cy="46" r="3.5"/></g></g>
+<g clip-path="url(#r)"><g transform="matrix(1 -.56 0 1 100 94)"><circle cx="25" cy="30" r="15" fill="#ffd22e" opacity=".35"/><circle cx="25" cy="30" r="9" fill="url(#g)"/><circle cx="22" cy="27" r="2.6" fill="#fff" opacity=".8"/></g></g>
+</svg>

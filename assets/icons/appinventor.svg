@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200"><title>MIT App Inventor</title>
+<ellipse cx="100" cy="176" rx="50" ry="8" fill="#081d5c" opacity=".14"/>
+<rect x="56" y="14" width="88" height="160" rx="18" fill="#0b2a6b"/><rect x="63" y="30" width="74" height="130" rx="6" fill="#f4f7ff"/><rect x="88" y="19" width="24" height="5" rx="2.5" fill="#3a4f8f"/>
+<rect x="72" y="40" width="56" height="26" rx="6" fill="#ff9f1c"/><circle cx="100" cy="40" r="5" fill="#f4f7ff"/><rect x="72" y="70" width="56" height="26" rx="6" fill="#46d38a"/><circle cx="100" cy="70" r="5" fill="#ff9f1c"/><circle cx="100" cy="96" r="5" fill="#46d38a"/>
+<rect x="72" y="100" width="56" height="26" rx="6" fill="#1552c4"/><circle cx="100" cy="100" r="5" fill="#46d38a"/>
+<g fill="#fff" opacity=".9"><rect x="80" y="49" width="26" height="4" rx="2"/><rect x="80" y="79" width="20" height="4" rx="2"/><rect x="80" y="109" width="32" height="4" rx="2"/></g>
+<rect x="72" y="134" width="56" height="16" rx="8" fill="#ffd22e"/>
+<g transform="rotate(14 160 60)"><rect x="140" y="38" width="44" height="26" rx="6" fill="#ff5d73"/><circle cx="162" cy="38" r="5" fill="#fff"/><rect x="148" y="47" width="24" height="4" rx="2" fill="#fff" opacity=".9"/></g>
+<path d="M40 60 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4 Z" fill="#ffd22e"/>
+</svg>
