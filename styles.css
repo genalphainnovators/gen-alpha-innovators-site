@@ -235,3 +235,6 @@ footer{background:#04091f;color:#c8cee3;padding:56px 0 24px}
 .courses.more h3{font-size:1.05rem}
 @media (max-width:1000px){.courses.more li{width:calc((100% - 48px)/3)}}
 @media (max-width:560px){.courses.more{gap:14px}.courses.more li{width:calc((100% - 14px)/2)}.courses.more h3{font-size:.98rem}}
+
+/* arrows and dots must sit above the title block on the cover slide */
+.hero-carousel .arrow,.hero-carousel .dots{z-index:2}
