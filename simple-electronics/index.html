@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&amp;family=Mulish:wght@400;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261205">
+<link rel="stylesheet" href="../styles.css?v=20261206">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -41,7 +41,16 @@
       <div class="track">
         <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 7">
           <img src="../assets/covers/simple-electronics.webp" alt="Night-light circuit built on a breadboard" width="1536" height="1024" fetchpriority="high">
-          <p class="cover-tagline">Discover. Connect. Create. Innovate!</p>
+          <div class="cover-copy">
+            <p class="pill">Creative technology for young innovators</p>
+            <h1>Simple Electronics – Explore the World of Electronic Circuits</h1>
+            <p class="tagline">Discover. Connect. Create. Innovate!</p>
+            <p class="lead">Have you ever thought about building your own electronic circuits?</p>
+            <div class="actions">
+              <a class="btn btn-yellow" href="#modules">Explore the Learning Modules</a>
+              <a class="btn btn-outline" href="../#contact">Ask About the Course</a>
+            </div>
+          </div>
         </div>
         <div class="slide shot" role="group" aria-roledescription="slide" aria-label="2 of 7">
           <img class="bg" src="../assets/gallery/electronics-1.webp" alt="" aria-hidden="true" width="1086" height="1448" loading="lazy">
@@ -72,18 +81,6 @@
       <button type="button" class="arrow next" aria-label="Next image">›</button>
       <div class="dots" aria-label="Choose an image"></div>
   </div>
-
-  <section class="section course-title">
-    <div class="wrap narrow">
-        <p class="pill">Creative technology for young innovators</p>
-        <h1>Simple Electronics – Explore the World of Electronic Circuits</h1>
-        <p class="lead">Have you ever thought about building your own electronic circuits?</p>
-        <div class="actions">
-          <a class="btn btn-yellow" href="#modules">Explore the Learning Modules</a>
-          <a class="btn btn-outline" href="../#contact">Ask About the Course</a>
-        </div>
-    </div>
-  </section>
 
   <section class="section course-intro">
     <div class="wrap narrow">
@@ -185,6 +182,6 @@
   menu.addEventListener('click', e => { if (e.target.closest('a')) set(false); });
   addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
 </script>
-<script src="../assets/gallery.js?v=20261205" defer></script>
+<script src="../assets/gallery.js?v=20261206" defer></script>
 </body>
 </html>

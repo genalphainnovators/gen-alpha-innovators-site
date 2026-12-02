@@ -23,7 +23,11 @@
   track.addEventListener('scroll', mark, { passive: true });
   gallery.querySelector('.prev').addEventListener('click', () => go(current() - 1));
   gallery.querySelector('.next').addEventListener('click', () => go(current() + 1));
+  let last = -1, waited = 0;
   setInterval(() => {
-    if (!calm.matches && !document.hidden && !gallery.matches(':hover') && !gallery.querySelector(':focus-visible')) go(current() + 1);
-  }, 5000);
+    const at = current();
+    if (at !== last) { last = at; waited = 0; }
+    if (calm.matches || document.hidden || gallery.matches(':hover') || gallery.querySelector(':focus-visible')) return;
+    if (++waited >= (at === 0 ? 12 : 5)) go(at + 1); // the cover slide holds the title, so linger longer
+  }, 1000);
 })();

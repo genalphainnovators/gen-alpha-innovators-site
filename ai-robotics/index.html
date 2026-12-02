@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&amp;family=Mulish:wght@400;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261205">
+<link rel="stylesheet" href="../styles.css?v=20261206">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -41,7 +41,16 @@
       <div class="track">
         <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 2">
           <img src="../assets/covers/ai-robotics.webp" alt="Line-following robot car on a black track" width="1536" height="1024" fetchpriority="high">
-          <p class="cover-tagline">Imagine, Innovate, Build and Bring Robots to Life!</p>
+          <div class="cover-copy">
+            <p class="pill">Creative technology for young innovators</p>
+            <h1>AI &amp; Robotics – Explore the World of Artificial Intelligence, Robotics &amp; Smart Automation</h1>
+            <p class="tagline">Imagine, Innovate, Build and Bring Robots to Life!</p>
+            <p class="lead">Discover how AI, robotics, and smart automation can help solve real-world problems.</p>
+            <div class="actions">
+              <a class="btn btn-yellow" href="#modules">Explore the Learning Modules</a>
+              <a class="btn btn-outline" href="../#contact">Ask About the Course</a>
+            </div>
+          </div>
         </div>
         <div class="slide shot" role="group" aria-roledescription="slide" aria-label="2 of 2">
           <img class="bg" src="../assets/gallery/ai-robotics-1.webp" alt="" aria-hidden="true" width="1402" height="1122" loading="lazy">
@@ -52,18 +61,6 @@
       <button type="button" class="arrow next" aria-label="Next image">›</button>
       <div class="dots" aria-label="Choose an image"></div>
   </div>
-
-  <section class="section course-title">
-    <div class="wrap narrow">
-        <p class="pill">Creative technology for young innovators</p>
-        <h1>AI &amp; Robotics – Explore the World of Artificial Intelligence, Robotics &amp; Smart Automation</h1>
-        <p class="lead">Discover how AI, robotics, and smart automation can help solve real-world problems.</p>
-        <div class="actions">
-          <a class="btn btn-yellow" href="#modules">Explore the Learning Modules</a>
-          <a class="btn btn-outline" href="../#contact">Ask About the Course</a>
-        </div>
-    </div>
-  </section>
 
   <section class="section course-intro">
     <div class="wrap narrow">
@@ -161,6 +158,6 @@
   menu.addEventListener('click', e => { if (e.target.closest('a')) set(false); });
   addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
 </script>
-<script src="../assets/gallery.js?v=20261205" defer></script>
+<script src="../assets/gallery.js?v=20261206" defer></script>
 </body>
 </html>
