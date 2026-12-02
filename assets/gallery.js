@@ -3,6 +3,7 @@
   const gallery = document.querySelector('.course-gallery');
   const track = gallery.querySelector('.track');
   const slides = [...track.children];
+  if (slides.length < 2) { gallery.querySelectorAll('.arrow, .dots').forEach(el => el.hidden = true); return; }
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
   const current = () => Math.round(track.scrollLeft / track.clientWidth);
   const go = i => track.scrollTo({ left: (i + slides.length) % slides.length * track.clientWidth, behavior: calm.matches ? 'auto' : 'smooth' });
