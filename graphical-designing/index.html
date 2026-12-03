@@ -37,18 +37,41 @@
 </header>
 
 <main id="main">
-  <div class="cover-wrap">
-    <img class="cover" src="../assets/covers/graphical-designing.webp" alt="Space rocket poster on screen and printed on paper" width="1536" height="1024">
-    <div class="cover-copy">
-      <p class="pill">Creative technology for young innovators</p>
-      <h1>Graphical Designing – Explore the World of Creativity &amp; Digital Design</h1>
-      <p class="tagline">Imagine, Design, Create and Inspire!</p>
-      <p class="lead">Discover how visual design helps us communicate ideas creatively and effectively.</p>
-      <div class="actions">
-        <a class="btn btn-yellow" href="#modules">Explore the Learning Modules</a>
-        <a class="btn btn-outline" href="../#contact">Ask About the Course</a>
+  <div class="carousel hero-carousel" aria-roledescription="carousel" aria-label="Graphical Designing course pictures">
+    <div class="track">
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 5">
+        <img src="../assets/covers/graphical-designing.webp" alt="Space rocket poster on screen and printed on paper" width="1536" height="1024" fetchpriority="high">
+        <div class="cover-copy">
+          <p class="pill">Creative technology for young innovators</p>
+          <h1>Graphical Designing – Explore the World of Creativity &amp; Digital Design</h1>
+          <p class="tagline">Imagine, Design, Create and Inspire!</p>
+          <p class="lead">Discover how visual design helps us communicate ideas creatively and effectively.</p>
+          <div class="actions">
+            <a class="btn btn-yellow" href="#modules">Explore the Learning Modules</a>
+            <a class="btn btn-outline" href="../#contact">Ask About the Course</a>
+          </div>
+        </div>
+      </div>
+      <div class="slide shot" role="group" aria-roledescription="slide" aria-label="2 of 5">
+        <img class="bg" src="../assets/Canva%20logo.png" alt="" aria-hidden="true" width="1920" height="1080" loading="lazy">
+        <img class="fg" src="../assets/Canva%20logo.png" alt="Canva cover design featuring the Gen Alpha Innovators logo and a student creating an electronics project" width="1920" height="1080" loading="lazy">
+      </div>
+      <div class="slide shot" role="group" aria-roledescription="slide" aria-label="3 of 5">
+        <img class="bg" src="../assets/Canva2.png" alt="" aria-hidden="true" width="1920" height="1080" loading="lazy">
+        <img class="fg" src="../assets/Canva2.png" alt="Canva introduction graphic with examples of digital media and creative projects" width="1920" height="1080" loading="lazy">
+      </div>
+      <div class="slide shot" role="group" aria-roledescription="slide" aria-label="4 of 5">
+        <img class="bg" src="../assets/Canva3flashcards.png" alt="" aria-hidden="true" width="1920" height="1080" loading="lazy">
+        <img class="fg" src="../assets/Canva3flashcards.png" alt="Vegetable flashcards designed with colourful illustrations and labels" width="1920" height="1080" loading="lazy">
+      </div>
+      <div class="slide shot" role="group" aria-roledescription="slide" aria-label="5 of 5">
+        <img class="bg" src="../assets/canva4poster.png" alt="" aria-hidden="true" width="1920" height="1080" loading="lazy">
+        <img class="fg" src="../assets/canva4poster.png" alt="Grocery sale poster designed with bright colours and fresh produce" width="1920" height="1080" loading="lazy">
       </div>
     </div>
+    <button type="button" class="arrow prev" aria-label="Previous image">‹</button>
+    <button type="button" class="arrow next" aria-label="Next image">›</button>
+    <div class="dots" aria-label="Choose an image"></div>
   </div>
 
   <section class="section course-intro">
@@ -161,5 +184,6 @@
   menu.addEventListener('click', e => { if (e.target.closest('a')) set(false); });
   addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
 </script>
+<script src="../assets/gallery.js?v=20261209" defer></script>
 </body>
 </html>
