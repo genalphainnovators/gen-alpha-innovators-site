@@ -202,6 +202,8 @@ footer{background:#04091f;color:#c8cee3;padding:56px 0 24px}
 
 /* Course banner carousel: cover picture first, then project pictures */
 .hero-carousel .track,.cover-wrap .cover{height:max(560px,min(52vw,100vh - 150px))}
+.hero-carousel .slide:not(.shot){background:#0d1433}
+.hero-carousel .slide:not(.shot)>img{object-fit:cover}
 .hero-carousel .slide.shot{background:#0d1433}
 .hero-carousel .slide.shot .bg{object-fit:cover;filter:blur(28px) brightness(.55);transform:scale(1.15)}
 .hero-carousel .slide.shot .fg{object-fit:contain}
