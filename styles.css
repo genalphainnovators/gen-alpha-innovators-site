@@ -240,3 +240,9 @@ footer{background:#04091f;color:#c8cee3;padding:56px 0 24px}
 
 /* arrows and dots must sit above the title block on the cover slide */
 .hero-carousel .arrow,.hero-carousel .dots{z-index:2}
+
+/* footer address with map links */
+.address{display:flex;gap:10px;align-items:flex-start;margin-top:6px}
+.address .ico{margin-top:4px}
+.map-links{display:flex;flex-wrap:wrap;gap:6px 20px;padding-left:30px}
+.map-links a{text-decoration:underline;text-underline-offset:3px;font-weight:700}
