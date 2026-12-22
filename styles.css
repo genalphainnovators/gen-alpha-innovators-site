@@ -248,14 +248,14 @@ footer{background:#04091f;color:#c8cee3;padding:56px 0 24px}
 .map-links a{text-decoration:underline;text-underline-offset:3px;font-weight:700}
 
 /* Homepage hero: cover video behind the first slide's existing content */
-.hero-video{background:#050f38 url("assets/genalpha-cover-course-text-poster.jpg") center 78%/cover no-repeat}
-.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 78%}
+.hero-video{background:#050f38 url("assets/genalpha-cover-course-text-poster.jpg") center 100%/cover no-repeat}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 100%}
 .hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgb(5 15 56/.52),rgb(5 15 56/.26) 45%,rgb(5 15 56/.48))}
 .hero-video .wrap{position:relative;z-index:1;text-shadow:0 2px 14px rgb(5 15 56/.65)}
 .hero-controls{position:absolute;right:16px;bottom:12px;z-index:2;display:flex;gap:8px}
 .hero-controls button{padding:6px 14px;border-radius:99px;border:1px solid rgb(255 255 255/.7);background:rgb(5 15 56/.55);color:#fff;font:700 .85rem Mulish,system-ui,sans-serif;cursor:pointer}
 @media (max-width:700px){
-  .hero-bg{object-position:32% 78%}
+  .hero-bg{object-position:32% 100%}
   .hero-controls{right:12px;bottom:44px}
 }
 @media (prefers-reduced-motion:reduce){
