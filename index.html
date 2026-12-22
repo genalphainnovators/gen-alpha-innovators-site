@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261222k">
+<link rel="stylesheet" href="styles.css?v=20261222l">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -104,44 +104,42 @@
 
   <section class="section profile-section" id="profile">
     <div class="wrap">
-      <div class="profile-head">
-        <div>
-          <h2>Our Profile</h2>
-          <p class="sub">The research, teaching and industry experience behind our mentoring.</p>
+      <h2>Our Profile</h2>
+      <p class="sub">The research, teaching and industry experience behind our mentoring.</p>
+      <div class="profile-showcase">
+        <div class="profile-stage" id="profile-panel" role="tabpanel" aria-labelledby="profile-tab-0" style="--tint:#ddf5fd">
+          <span class="profile-stage-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+          <h3 class="profile-stage-title">Research</h3>
+          <p class="profile-stage-text">Published research papers in IEEE conferences, reputed journals and book chapters.</p>
+          <p class="profile-stage-count" aria-hidden="true"><span class="profile-stage-now">1</span> / 6</p>
         </div>
-        <div class="profile-filters" role="group" aria-label="Filter profile highlights">
-          <button type="button" class="profile-chip is-active" data-filter="all" aria-pressed="true">All</button>
-          <button type="button" class="profile-chip" data-filter="research" aria-pressed="false">Research</button>
-          <button type="button" class="profile-chip" data-filter="teaching" aria-pressed="false">Teaching</button>
-          <button type="button" class="profile-chip" data-filter="industry" aria-pressed="false">Industry &amp; Skills</button>
+        <div class="profile-tabs" role="tablist" aria-label="Profile highlights">
+          <button type="button" class="profile-tab is-active" role="tab" id="profile-tab-0" aria-selected="true" aria-controls="profile-panel" data-title="Research" data-text="Published research papers in IEEE conferences, reputed journals and book chapters." data-tint="#ddf5fd">
+            <span class="profile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+            <span>Research</span><span class="profile-tab-bar" aria-hidden="true"></span>
+          </button>
+<button type="button" class="profile-tab" role="tab" id="profile-tab-1" aria-selected="false" aria-controls="profile-panel" data-title="Workshops Conducted" data-text="Conducted technical workshops on OPAL-RT, Power Electronics, Smart Grids and Microgrids." data-tint="#fddfa0">
+            <span class="profile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v3M8 21h8M7 12l3-3 2 2 4-4"/></svg></span>
+            <span>Workshops Conducted</span><span class="profile-tab-bar" aria-hidden="true"></span>
+          </button>
+<button type="button" class="profile-tab" role="tab" id="profile-tab-2" aria-selected="false" aria-controls="profile-panel" data-title="Advanced Training" data-text="Attended advanced workshops at NIT Warangal on Arduino and Cloud Computing." data-tint="#efcefe">
+            <span class="profile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 4 10 5-10 5L2 9z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5M22 9v5"/></svg></span>
+            <span>Advanced Training</span><span class="profile-tab-bar" aria-hidden="true"></span>
+          </button>
+<button type="button" class="profile-tab" role="tab" id="profile-tab-3" aria-selected="false" aria-controls="profile-panel" data-title="Teaching" data-text="Experienced Engineering Faculty, mentoring students in major and minor projects." data-tint="#c7f5bc">
+            <span class="profile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.2 3.4-5 6.5-5s5.7 1.8 6.5 5M16 5.2a3.5 3.5 0 0 1 0 5.9M17.8 15.4c2 .7 3.3 2.2 3.8 4.6"/></svg></span>
+            <span>Teaching</span><span class="profile-tab-bar" aria-hidden="true"></span>
+          </button>
+<button type="button" class="profile-tab" role="tab" id="profile-tab-4" aria-selected="false" aria-controls="profile-panel" data-title="Technical Skills" data-text="Skilled in Python, Machine Learning, MATLAB and Software Development." data-tint="#adf7d7">
+            <span class="profile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></span>
+            <span>Technical Skills</span><span class="profile-tab-bar" aria-hidden="true"></span>
+          </button>
+<button type="button" class="profile-tab" role="tab" id="profile-tab-5" aria-selected="false" aria-controls="profile-panel" data-title="Industry" data-text="Industry experience as a Software Engineer across multiple organizations." data-tint="#ffc5be">
+            <span class="profile-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 3-3h0a3 3 0 0 1 3 3v2M3 13h18"/></svg></span>
+            <span>Industry</span><span class="profile-tab-bar" aria-hidden="true"></span>
+          </button>
         </div>
       </div>
-      <ul class="profile">
-        <li class="profile-card wide" data-cat="research" style="--tint:#ddf5fd">
-          <span class="profile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
-          <h3>Research</h3><p>Published research papers in IEEE conferences, reputed journals and book chapters.</p>
-        </li>
-        <li class="profile-card wide" data-cat="teaching" style="--tint:#fddfa0">
-          <span class="profile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v3M8 21h8M7 12l3-3 2 2 4-4"/></svg></span>
-          <h3>Workshops Conducted</h3><p>Conducted technical workshops on OPAL-RT, Power Electronics, Smart Grids and Microgrids.</p>
-        </li>
-        <li class="profile-card" data-cat="research" style="--tint:#efcefe">
-          <span class="profile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 4 10 5-10 5L2 9z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5M22 9v5"/></svg></span>
-          <h3>Advanced Training</h3><p>Attended advanced workshops at NIT Warangal on Arduino and Cloud Computing.</p>
-        </li>
-        <li class="profile-card" data-cat="teaching" style="--tint:#c7f5bc">
-          <span class="profile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.2 3.4-5 6.5-5s5.7 1.8 6.5 5M16 5.2a3.5 3.5 0 0 1 0 5.9M17.8 15.4c2 .7 3.3 2.2 3.8 4.6"/></svg></span>
-          <h3>Teaching</h3><p>Experienced Engineering Faculty, mentoring students in major and minor projects.</p>
-        </li>
-        <li class="profile-card" data-cat="industry" style="--tint:#adf7d7">
-          <span class="profile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></span>
-          <h3>Technical Skills</h3><p>Skilled in Python, Machine Learning, MATLAB and Software Development.</p>
-        </li>
-        <li class="profile-card" data-cat="industry" style="--tint:#ffc5be">
-          <span class="profile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 3-3h0a3 3 0 0 1 3 3v2M3 13h18"/></svg></span>
-          <h3>Industry</h3><p>Industry experience as a Software Engineer across multiple organizations.</p>
-        </li>
-      </ul>
     </div>
   </section>
 
@@ -205,28 +203,54 @@
 
   document.querySelectorAll('.vision-video video').forEach(v => v.addEventListener('dblclick', e => e.preventDefault()));
 
-  // Our Profile: filter chips + reveal-once stagger
+  // Our Profile: auto-rotating spotlight, tap/hover/keyboard to choose
   const profileSection = document.querySelector('.profile-section');
   if (profileSection) {
-    const chips = profileSection.querySelectorAll('.profile-chip');
-    const cards = profileSection.querySelectorAll('.profile-card');
-    chips.forEach(chip => chip.addEventListener('click', () => {
-      chips.forEach(c => { c.classList.toggle('is-active', c === chip); c.setAttribute('aria-pressed', String(c === chip)); });
-      const f = chip.dataset.filter;
-      cards.forEach(card => {
-        const show = f === 'all' || card.dataset.cat === f;
-        card.classList.toggle('is-hidden', !show);
-        if (show) { card.classList.remove('pop'); void card.offsetWidth; card.classList.add('pop'); }
+    const tabs = [...profileSection.querySelectorAll('.profile-tab')];
+    const stage = profileSection.querySelector('.profile-stage');
+    const stageIcon = profileSection.querySelector('.profile-stage-icon svg');
+    const stageTitle = profileSection.querySelector('.profile-stage-title');
+    const stageText = profileSection.querySelector('.profile-stage-text');
+    const stageNow = profileSection.querySelector('.profile-stage-now');
+    const calmProfile = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let current = 0, timer = null;
+    const show = i => {
+      current = (i + tabs.length) % tabs.length;
+      tabs.forEach((t, j) => { t.classList.toggle('is-active', j === current); t.setAttribute('aria-selected', String(j === current)); });
+      const tab = tabs[current];
+      stage.style.setProperty('--tint', tab.dataset.tint);
+      stage.setAttribute('aria-labelledby', tab.id);
+      stageIcon.innerHTML = tab.querySelector('svg').innerHTML;
+      stageTitle.textContent = tab.dataset.title;
+      stageText.textContent = tab.dataset.text;
+      stageNow.textContent = current + 1;
+      stage.classList.remove('swap'); void stage.offsetWidth; stage.classList.add('swap');
+    };
+    const stop = () => { if (timer) { clearInterval(timer); timer = null; } profileSection.classList.remove('playing'); };
+    const start = () => {
+      stop();
+      if (calmProfile) return;
+      profileSection.classList.add('playing');
+      timer = setInterval(() => show(current + 1), 4000);
+    };
+    tabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => { show(i); start(); });
+      tab.addEventListener('mouseenter', () => { if (matchMedia('(hover:hover) and (pointer:fine)').matches) { show(i); stop(); } });
+      tab.addEventListener('keydown', e => {
+        if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp' && e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        e.preventDefault();
+        const next = (i + (e.key === 'ArrowDown' || e.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+        tabs[next].focus(); show(next); start();
       });
-    }));
-    if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
-      profileSection.classList.add('will-reveal');
-      cards.forEach((card, i) => card.style.setProperty('--d', (i * 60) + 'ms'));
-      const io = new IntersectionObserver(entries => {
-        entries.forEach(en => { if (en.isIntersecting) { profileSection.classList.add('revealed'); io.disconnect(); } });
-      }, { threshold: 0.15 });
+    });
+    profileSection.addEventListener('mouseleave', start);
+    profileSection.addEventListener('focusin', stop);
+    profileSection.addEventListener('focusout', e => { if (!profileSection.contains(e.relatedTarget)) start(); });
+    document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' ? start() : stop());
+    if ('IntersectionObserver' in window && !calmProfile) {
+      const io = new IntersectionObserver(en => en.forEach(x => x.isIntersecting ? start() : stop()), { threshold: 0.25 });
       io.observe(profileSection);
-    }
+    } else { show(0); }
   }
   const box = document.querySelector('.hero-video');
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
