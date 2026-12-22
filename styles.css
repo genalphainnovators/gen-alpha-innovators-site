@@ -261,3 +261,19 @@ footer{background:#04091f;color:#c8cee3;padding:56px 0 24px}
 @media (prefers-reduced-motion:reduce){
   .hero-bg,.hero-controls{display:none}
 }
+
+/* Homepage cover: video only, title at top, pill top-right, CTA at bottom */
+.hero-video{padding:0;height:clamp(560px,calc(100vh - 76px),840px)}
+.hero-video .hero-shade{background:linear-gradient(180deg,rgb(5 15 56/.55),rgb(5 15 56/.12) 35%,rgb(5 15 56/.18) 70%,rgb(5 15 56/.5))}
+.hero-pill{position:absolute;top:22px;right:22px;z-index:2;margin:0;background:rgb(5 15 56/.45);text-shadow:0 2px 10px rgb(5 15 56/.65)}
+.hero-top{padding-top:30px}
+.hero-top h1{margin-bottom:8px}
+.hero-bottom{position:absolute;left:0;right:0;bottom:34px;z-index:1;text-align:center}
+.hero-video .hero-controls{bottom:34px}
+@media (max-width:700px){
+  .hero-video{height:clamp(540px,82vh,720px)}
+  .hero-pill{top:14px;right:14px;padding:3px 14px;font-size:.9rem}
+  .hero-top{padding-top:58px}
+  .hero-bottom{bottom:78px}
+  .hero-video .hero-controls{right:12px;bottom:18px}
+}
