@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261222h">
+<link rel="stylesheet" href="styles.css?v=20261222i">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -70,7 +70,7 @@
   <section class="section vision" id="vision">
     <div class="wrap vision-grid">
       <figure class="vision-video">
-        <video controls preload="none" playsinline poster="assets/vision-left-poster.jpg" aria-label="GenAlpha Innovators vision video">
+        <video controls controlslist="nofullscreen" preload="none" playsinline poster="assets/vision-left-poster.jpg" aria-label="GenAlpha Innovators vision video">
           <source src="assets/vision-left-web.mp4" type="video/mp4">
         </video>
       </figure>
@@ -80,7 +80,7 @@
         <p>Our goal is to transform children from technology users into technology creators, innovators and confident problem-solvers.</p>
       </div>
       <figure class="vision-video">
-        <video controls preload="none" playsinline poster="assets/vision-right-poster.jpg" aria-label="Automatic Car Parking System, a GenAlpha Innovators student project">
+        <video controls controlslist="nofullscreen" preload="none" playsinline poster="assets/vision-right-poster.jpg" aria-label="Automatic Car Parking System, a GenAlpha Innovators student project">
           <source src="assets/vision-right-web.mp4" type="video/mp4">
         </video>
       </figure>
@@ -176,6 +176,7 @@
   menu.addEventListener('click', e => { if (e.target.closest('a')) set(false); });
   addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
 
+  document.querySelectorAll('.vision-video video').forEach(v => v.addEventListener('dblclick', e => e.preventDefault()));
   const box = document.querySelector('.hero-video');
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
   // hero background video: sound on by default where the browser allows it;
