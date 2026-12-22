@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261222e">
+<link rel="stylesheet" href="styles.css?v=20261222f">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -60,12 +60,14 @@
       <a class="btn btn-yellow" href="#courses">Explore Our Courses</a>
     </div>
     <div class="hero-controls">
-      <button type="button" class="hero-sound" aria-label="Turn background music on">Sound on</button>
-      <button type="button" class="hero-pause" aria-label="Pause background video">Pause</button>
+      <button type="button" class="hero-sound" aria-label="Turn background music off" aria-pressed="true">
+        <svg class="icon-sound-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.4 5.6a9 9 0 0 1 0 12.8"/></svg>
+        <svg class="icon-sound-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><path d="m16 9 6 6M22 9l-6 6"/></svg>
+      </button>
     </div>
   </section>
 
-  <section class="section dark" id="vision">
+  <section class="section vision" id="vision">
     <div class="wrap vision-grid">
       <figure class="vision-video">
         <video controls preload="none" playsinline poster="assets/vision-left-poster.jpg" aria-label="GenAlpha Innovators vision video">
@@ -76,7 +78,7 @@
         <h2>Our Vision</h2>
         <p>To empower the next generation with future-ready technology skills, creativity and innovation through hands-on learning in STEM, Electronics, AI, Robotics, Coding and Digital Design.</p>
         <p>Our goal is to transform children from technology users into technology creators, innovators and confident problem-solvers.</p>
-        <a class="btn btn-white" href="#contact">Enquire for Your Child</a>
+        <a class="btn btn-primary" href="#contact">Enquire for Your Child</a>
       </div>
       <figure class="vision-video">
         <video controls preload="none" playsinline poster="assets/vision-right-poster.jpg" aria-label="Automatic Car Parking System, a GenAlpha Innovators student project">
@@ -177,39 +179,43 @@
 
   const box = document.querySelector('.hero-video');
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
-  // hero background video: muted autoplay, tap Sound on for the BGM
+  // hero background video: sound on by default where the browser allows it;
+  // browsers block unmuted autoplay, so fall back to muted and unmute on first tap/click
   const heroVideo = box.querySelector('.hero-bg');
   const soundBtn = box.querySelector('.hero-sound');
-  const pauseBtn = box.querySelector('.hero-pause');
   const smallScreen = matchMedia('(max-width: 700px)');
-  let heroPausedByUser = false;
+  let soundChosenByUser = false;
+  const reflectSound = () => {
+    const on = heroVideo && !heroVideo.muted;
+    soundBtn.classList.toggle('is-muted', !on);
+    soundBtn.setAttribute('aria-pressed', String(on));
+    soundBtn.setAttribute('aria-label', on ? 'Turn background music off' : 'Turn background music on');
+  };
+  const playHero = () => { if (heroVideo && !calm.matches) heroVideo.play().catch(() => {}); };
   const setHeroSrc = () => {
     if (!heroVideo || calm.matches) return;
     const src = smallScreen.matches ? heroVideo.dataset.mobile : heroVideo.dataset.desktop;
-    if (!heroVideo.src.endsWith(src)) {
-      heroVideo.src = src;
-      heroVideo.load();
-      if (!heroPausedByUser) heroVideo.play().catch(() => {});
-    }
+    if (!heroVideo.src.endsWith(src)) { heroVideo.src = src; heroVideo.load(); playHero(); }
   };
-  if (heroVideo && soundBtn && pauseBtn) {
+  if (heroVideo && soundBtn) {
+    heroVideo.muted = false;
     setHeroSrc();
+    heroVideo.play().catch(() => { heroVideo.muted = true; reflectSound(); playHero(); });
+    reflectSound();
     smallScreen.addEventListener('change', setHeroSrc);
-    pauseBtn.addEventListener('click', () => {
-      heroPausedByUser = !heroVideo.paused;
-      if (heroVideo.paused) heroVideo.play().catch(() => {}); else heroVideo.pause();
-      pauseBtn.textContent = heroPausedByUser ? 'Play' : 'Pause';
-      pauseBtn.setAttribute('aria-label', heroPausedByUser ? 'Play background video' : 'Pause background video');
-    });
     soundBtn.addEventListener('click', () => {
+      soundChosenByUser = true;
       heroVideo.muted = !heroVideo.muted;
-      if (!heroVideo.muted && heroVideo.paused) heroVideo.play().catch(() => {});
-      soundBtn.textContent = heroVideo.muted ? 'Sound on' : 'Sound off';
-      soundBtn.setAttribute('aria-label', heroVideo.muted ? 'Turn background music on' : 'Turn background music off');
+      if (!heroVideo.muted) playHero();
+      reflectSound();
     });
+    addEventListener('pointerdown', e => {
+      if (e.target.closest('.hero-sound')) return;
+      if (!soundChosenByUser && heroVideo.muted) { heroVideo.muted = false; playHero(); reflectSound(); }
+    }, { once: true });
     document.addEventListener('visibilitychange', () => {
-      if (calm.matches || heroPausedByUser) return;
-      if (document.visibilityState === 'visible') heroVideo.play().catch(() => {});
+      if (calm.matches) return;
+      if (document.visibilityState === 'visible') playHero();
       else heroVideo.pause();
     });
   }

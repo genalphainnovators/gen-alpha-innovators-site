@@ -278,12 +278,23 @@ footer{background:#04091f;color:#c8cee3;padding:56px 0 24px}
   .hero-video .hero-controls{right:12px;bottom:18px}
 }
 
-/* Our Vision: video | text | video */
-.vision-grid{display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:28px;align-items:center}
+/* Our Vision: video | text | video on warm cream */
+.section.vision{background:#fff7e6;color:var(--ink)}
+.vision-grid{width:min(1320px,100% - 40px);display:grid;grid-template-columns:1.3fr .85fr 1.3fr;gap:24px;align-items:center}
 .vision-video{margin:0}
-.vision-video video{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;background:#050f38;display:block}
-.vision-text{text-align:center}
+.vision-video video{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;background:#050f38;display:block;box-shadow:0 14px 34px rgb(8 29 92/.18)}
+.vision-text{text-align:left}
+.vision-text h2{color:var(--navy);text-align:left}
+.vision-text p{color:#333d57;margin-bottom:14px;text-align:left}
+.vision-text .btn{margin-top:6px}
 @media (max-width:900px){
   .vision-grid{grid-template-columns:1fr}
   .vision-text{order:-1}
 }
+/* speaker toggle on cover */
+.hero-controls button.hero-sound{width:46px;height:46px;padding:0;border-radius:50%;display:grid;place-items:center}
+.hero-sound svg{width:22px;height:22px}
+.hero-sound .icon-sound-off{display:none}
+.hero-sound.is-muted .icon-sound-on{display:none}
+.hero-sound.is-muted .icon-sound-off{display:block}
+.hero-sound:active{transform:scale(.97)}
