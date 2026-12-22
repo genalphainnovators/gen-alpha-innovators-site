@@ -277,3 +277,13 @@ footer{background:#04091f;color:#c8cee3;padding:56px 0 24px}
   .hero-bottom{bottom:78px}
   .hero-video .hero-controls{right:12px;bottom:18px}
 }
+
+/* Our Vision: video | text | video */
+.vision-grid{display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:28px;align-items:center}
+.vision-video{margin:0}
+.vision-video video{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;background:#050f38;display:block}
+.vision-text{text-align:center}
+@media (max-width:900px){
+  .vision-grid{grid-template-columns:1fr}
+  .vision-text{order:-1}
+}
