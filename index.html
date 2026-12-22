@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261222i">
+<link rel="stylesheet" href="styles.css?v=20261222j">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -102,18 +102,45 @@
     </div>
   </section>
 
-  <section class="section" id="profile">
+  <section class="section profile-section" id="profile">
     <div class="wrap">
-      <h2>Our Profile</h2>
-      <p class="sub">The research, teaching and industry experience behind our mentoring.</p>
-      <img class="mentors" src="assets/mentors.webp" alt="" width="405" height="227" loading="lazy">
+      <div class="profile-head">
+        <div>
+          <h2>Our Profile</h2>
+          <p class="sub">The research, teaching and industry experience behind our mentoring.</p>
+        </div>
+        <div class="profile-filters" role="group" aria-label="Filter profile highlights">
+          <button type="button" class="profile-chip is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="profile-chip" data-filter="research" aria-pressed="false">Research</button>
+          <button type="button" class="profile-chip" data-filter="teaching" aria-pressed="false">Teaching</button>
+          <button type="button" class="profile-chip" data-filter="industry" aria-pressed="false">Industry &amp; Skills</button>
+        </div>
+      </div>
       <ul class="profile">
-        <li><h3>Research</h3><p>Published research papers in IEEE conferences, reputed journals and book chapters.</p></li>
-        <li><h3>Workshops Conducted</h3><p>Conducted technical workshops on OPAL-RT, Power Electronics, Smart Grids and Microgrids.</p></li>
-        <li><h3>Advanced Training</h3><p>Attended advanced workshops at NIT Warangal on Arduino and Cloud Computing.</p></li>
-        <li><h3>Teaching</h3><p>Experienced Engineering Faculty, mentoring students in major and minor projects.</p></li>
-        <li><h3>Technical Skills</h3><p>Skilled in Python, Machine Learning, MATLAB and Software Development.</p></li>
-        <li><h3>Industry</h3><p>Industry experience as a Software Engineer across multiple organizations.</p></li>
+        <li class="profile-card wide" data-cat="research" style="--tint:#ddf5fd">
+          <span class="profile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+          <h3>Research</h3><p>Published research papers in IEEE conferences, reputed journals and book chapters.</p>
+        </li>
+        <li class="profile-card wide" data-cat="teaching" style="--tint:#fddfa0">
+          <span class="profile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v3M8 21h8M7 12l3-3 2 2 4-4"/></svg></span>
+          <h3>Workshops Conducted</h3><p>Conducted technical workshops on OPAL-RT, Power Electronics, Smart Grids and Microgrids.</p>
+        </li>
+        <li class="profile-card" data-cat="research" style="--tint:#efcefe">
+          <span class="profile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 4 10 5-10 5L2 9z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5M22 9v5"/></svg></span>
+          <h3>Advanced Training</h3><p>Attended advanced workshops at NIT Warangal on Arduino and Cloud Computing.</p>
+        </li>
+        <li class="profile-card" data-cat="teaching" style="--tint:#c7f5bc">
+          <span class="profile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.2 3.4-5 6.5-5s5.7 1.8 6.5 5M16 5.2a3.5 3.5 0 0 1 0 5.9M17.8 15.4c2 .7 3.3 2.2 3.8 4.6"/></svg></span>
+          <h3>Teaching</h3><p>Experienced Engineering Faculty, mentoring students in major and minor projects.</p>
+        </li>
+        <li class="profile-card" data-cat="industry" style="--tint:#adf7d7">
+          <span class="profile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></span>
+          <h3>Technical Skills</h3><p>Skilled in Python, Machine Learning, MATLAB and Software Development.</p>
+        </li>
+        <li class="profile-card" data-cat="industry" style="--tint:#ffc5be">
+          <span class="profile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 3-3h0a3 3 0 0 1 3 3v2M3 13h18"/></svg></span>
+          <h3>Industry</h3><p>Industry experience as a Software Engineer across multiple organizations.</p>
+        </li>
       </ul>
     </div>
   </section>
@@ -177,6 +204,30 @@
   addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
 
   document.querySelectorAll('.vision-video video').forEach(v => v.addEventListener('dblclick', e => e.preventDefault()));
+
+  // Our Profile: filter chips + reveal-once stagger
+  const profileSection = document.querySelector('.profile-section');
+  if (profileSection) {
+    const chips = profileSection.querySelectorAll('.profile-chip');
+    const cards = profileSection.querySelectorAll('.profile-card');
+    chips.forEach(chip => chip.addEventListener('click', () => {
+      chips.forEach(c => { c.classList.toggle('is-active', c === chip); c.setAttribute('aria-pressed', String(c === chip)); });
+      const f = chip.dataset.filter;
+      cards.forEach(card => {
+        const show = f === 'all' || card.dataset.cat === f;
+        card.classList.toggle('is-hidden', !show);
+        if (show) { card.classList.remove('pop'); void card.offsetWidth; card.classList.add('pop'); }
+      });
+    }));
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+      profileSection.classList.add('will-reveal');
+      cards.forEach((card, i) => card.style.setProperty('--d', (i * 60) + 'ms'));
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(en => { if (en.isIntersecting) { profileSection.classList.add('revealed'); io.disconnect(); } });
+      }, { threshold: 0.15 });
+      io.observe(profileSection);
+    }
+  }
   const box = document.querySelector('.hero-video');
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
   // hero background video: sound on by default where the browser allows it;
