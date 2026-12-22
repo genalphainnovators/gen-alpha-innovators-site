@@ -279,13 +279,13 @@ footer{background:#04091f;color:#c8cee3;padding:56px 0 24px}
 }
 
 /* Our Vision: video | text | video on warm cream */
-.section.vision{background:#0e4f4a;color:#fff}
+.section.vision{background:#e1effc;color:var(--ink)}
 .vision-grid{width:min(1320px,100% - 40px);display:grid;grid-template-columns:1.3fr .85fr 1.3fr;gap:24px;align-items:center}
 .vision-video{margin:0}
 .vision-video video{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;background:#050f38;display:block;box-shadow:0 14px 34px rgb(8 29 92/.18)}
 .vision-text{text-align:left}
-.vision-text h2{color:#ffd22e;text-align:left}
-.vision-text p{color:#e2f2ee;margin-bottom:14px;text-align:left}
+.vision-text h2{color:var(--navy);text-align:left}
+.vision-text p{color:#2b3a55;margin-bottom:14px;text-align:left}
 .vision-text .btn{margin-top:6px}
 @media (max-width:900px){
   .vision-grid{grid-template-columns:1fr}
